@@ -1,0 +1,13 @@
+{
+    "name": "storyflow",
+    "version": "1.0.0",
+    "description": "Full stack app with Vue frontend and Express backend",
+    "scripts": {
+        "dev": "concurrently \"npm run dev --prefix frontend\" \"npm run dev --prefix backend\"",
+        "build": "npm run build --prefix backend",
+        "install-all": "npm install && npm install --prefix frontend && npm install --prefix backend"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
