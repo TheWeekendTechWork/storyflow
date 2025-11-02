@@ -1,0 +1,152 @@
+/**
+ * StoryFlow Design Tokens
+ * Solarized Color Palette + Bulma CSS Framework
+ * 
+ * This file defines the unified color system for all pages using
+ * Solarized colors with Bulma component structure.
+ */
+
+// ============================================================================
+// SOLARIZED BASE COLORS
+// ============================================================================
+// Designed for perceptual uniformity in lightness and pleasing hue combinations
+
+:root {
+  // Dark Mode Backgrounds
+  --solarized-base03: #002b36;  // Primary dark background
+  --solarized-base02: #073642;  // Secondary dark background / highlights
+  
+  // Light Mode Backgrounds  
+  --solarized-base3: #fdf6e3;   // Primary light background
+  --solarized-base2: #eee8d5;   // Secondary light background / highlights
+  
+  // Content/Emphasis Colors
+  --solarized-base01: #586e75;  // Optional emphasized content (light mode text)
+  --solarized-base00: #657b83;  // Body text / default code / primary content (light mode)
+  --solarized-base0: #839496;   // Body text / default code / primary content (dark mode)
+  --solarized-base1: #93a1a1;   // Comments / secondary content (dark mode)
+  
+  // ============================================================================
+  // SOLARIZED ACCENT COLORS
+  // ============================================================================
+  // Vibrant, harmonious colors for interactive elements and semantic meanings
+  
+  --solarized-yellow: #b58900;
+  --solarized-orange: #cb4b16;
+  --solarized-red: #dc322f;
+  --solarized-magenta: #d33682;
+  --solarized-violet: #6c71c4;
+  --solarized-blue: #268bd2;
+  --solarized-cyan: #2aa198;
+  --solarized-green: #859900;
+  
+  // ============================================================================
+  // SEMANTIC COLOR MAPPINGS
+  // ============================================================================
+  // Map Solarized colors to semantic purposes for consistent usage
+  
+  // Primary brand color
+  --color-primary: var(--solarized-blue);
+  --color-primary-light: #3ca3f3;
+  --color-primary-dark: #1d6ca8;
+  
+  // Success states
+  --color-success: var(--solarized-green);
+  --color-success-light: #a3c927;
+  --color-success-dark: #6a7400;
+  
+  // Warning states
+  --color-warning: var(--solarized-yellow);
+  --color-warning-light: #d4a000;
+  --color-warning-dark: #8f6f00;
+  
+  // Danger/Error states
+  --color-danger: var(--solarized-red);
+  --color-danger-light: #f04747;
+  --color-danger-dark: #a32424;
+  
+  // Info states
+  --color-info: var(--solarized-cyan);
+  --color-info-light: #3bc1b4;
+  --color-info-dark: #1d7c75;
+  
+  // Link colors
+  --color-link: var(--solarized-blue);
+  --color-link-hover: var(--solarized-violet);
+  
+  // ============================================================================
+  // THEME MODE COLORS (Light Mode Default)
+  // ============================================================================
+  
+  --color-background: var(--solarized-base3);
+  --color-background-secondary: var(--solarized-base2);
+  --color-text: var(--solarized-base00);
+  --color-text-secondary: var(--solarized-base01);
+  --color-border: #d3cbb8;
+  --color-shadow: rgba(101, 123, 131, 0.1);
+  
+  // ============================================================================
+  // DASHBOARD/STATUS COLORS
+  // ============================================================================
+  
+  --color-status-ahead: var(--solarized-green);
+  --color-status-ontrack: var(--solarized-cyan);
+  --color-status-atrisk: var(--solarized-yellow);
+  --color-status-behind: var(--solarized-red);
+  --color-accent: var(--solarized-magenta);
+  --color-kpi-bg: var(--solarized-base2);
+  --color-surface: var(--solarized-base3);
+  --text-muted: var(--solarized-base1);
+  
+  // ============================================================================
+  // COMPONENT TOKENS
+  // ============================================================================
+  
+  --progress-bar-height: 8px;
+  --status-pill-radius: 12px;
+  --kpi-card-shadow: 0 2px 4px var(--color-shadow);
+  --transition-speed: 0.2s;
+  --border-radius: 6px;
+  --card-shadow: 0 2px 8px var(--color-shadow);
+}
+
+// ============================================================================
+// DARK MODE OVERRIDES
+// ============================================================================
+// Switch to dark mode color palette
+
+body.theme-dark {
+  --color-background: var(--solarized-base03);
+  --color-background-secondary: var(--solarized-base02);
+  --color-text: var(--solarized-base0);
+  --color-text-secondary: var(--solarized-base1);
+  --color-border: #0d4454;
+  --color-shadow: rgba(0, 0, 0, 0.3);
+  --color-kpi-bg: var(--solarized-base02);
+  --color-surface: var(--solarized-base03);
+  --text-muted: var(--solarized-base01);
+}
+
+// ============================================================================
+// BULMA VARIABLE OVERRIDES
+// ============================================================================
+// Override Bulma's default colors with Solarized palette
+
+$primary: #268bd2;
+$success: #859900;
+$warning: #b58900;
+$danger: #dc322f;
+$info: #2aa198;
+$link: #268bd2;
+
+$background: #fdf6e3;
+$text: #657b83;
+$text-strong: #586e75;
+$border: #d3cbb8;
+
+// Bulma breakpoints for reference
+// Mobile: up to 768px
+// Tablet: 769px to 1023px
+// Desktop: 1024px to 1215px
+// Widescreen: 1216px to 1407px
+// FullHD: 1408px and above

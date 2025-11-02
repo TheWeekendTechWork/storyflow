@@ -2,15 +2,34 @@
     "name": "storyflow-backend",
     "version": "1.0.0",
     "main": "server.js",
+    "type": "module",
     "scripts": {
-        "start": "node server.js",
-        "dev": "nodemon server.js",
-        "build": "cd ../frontend && npm run build && rm -rf public && mv dist public"
+        "start": "NODE_ENV=production node server.js",
+        "dev": "NODE_ENV=development nodemon server.js",
+        "build": "cd ../frontend && npm run build && rm -rf public && mv dist public",
+        "install:prod": "npm install --omit=dev",
+        "test": "bash tests/run-all-tests.sh",
+        "test:e2e": "bash tests/e2e/test-e2e-comprehensive.sh",
+        "test:stress": "bash tests/stress/test-e2e-stress.sh"
     },
     "dependencies": {
-        "express": "^4.18.2"
+        "@aws-sdk/client-s3": "^3.921.0",
+        "@supabase/supabase-js": "^2.78.0",
+        "bcryptjs": "^3.0.2",
+        "better-sqlite3": "^12.4.1",
+        "dotenv": "^16.6.1",
+        "express": "^4.18.2",
+        "jsonwebtoken": "^9.0.2",
+        "pako": "^2.1.0",
+        "swagger-jsdoc": "^6.2.8",
+        "swagger-ui-express": "^5.0.1",
+        "uuid": "^13.0.0"
     },
     "devDependencies": {
         "nodemon": "^3.0.1"
+    },
+    "engines": {
+        "node": ">=18.0.0",
+        "npm": ">=9.0.0"
     }
 }

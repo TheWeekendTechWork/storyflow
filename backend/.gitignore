@@ -1,0 +1,8 @@
+node_modules/
+storyflow.db
+storyflow.db-shm
+storyflow.db-wal
+stories.db
+stories/
+public/
+.env

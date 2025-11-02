@@ -1,0 +1,13 @@
+# Production Installation (Lightweight)
+
+# Install ONLY production dependencies
+npm install --omit=dev --prefer-offline --no-audit --no-fund
+
+# Frontend
+cd frontend && npm install --omit=dev --prefer-offline --no-audit --no-fund && cd ..
+
+# Backend
+cd backend && npm install --omit=dev --prefer-offline --no-audit --no-fund && cd ..
+
+# Build optimized frontend
+npm run build
